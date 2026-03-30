@@ -11,23 +11,28 @@ from dotenv import load_dotenv
 load_dotenv()
 
 FEEDS = {
-    # Already in your list
     "Kyle Poyar": "https://kylepoyar.substack.com/feed",
     "Jaryd Herman": "https://www.howtheygrow.substack.com/feed/",
     "Lenny Rachitsky": "https://www.lennysnewsletter.substack.com/feed",
+    "Elena Verna": "https://elenaverna.substack.com/feed",           
+    "Casey Accidental": "https://caseyaccidental.substack.com/feed", 
+    "Rex Woodbury": "https://digitalnative.substack.com/feed",       
+    "Mario Gabriele": "https://thegeneralist.substack.com/feed",     
+    "Andrew Chen": "https://andrewchen.com/feed/",                   
+    "Kevin Indig": "https://www.kevin-indig.com/feed/",              
+    "Dave Gerhardt": "https://davegerhardt.substack.com/feed",      
+    "Sean Ellis": "https://seanellis.substack.com/feed",
+    "The Social Juice": "https://thesocialjuice.substack.com/feed",
+    "The Social Media Examiner": "https://www.socialmediaexaminer.com/feed/",
+    "The Marketing Millennials": "https://themarketingmillennials.com/feed",
+    "Ann Handley": "https://annhandley.com/feed/",
+    "Seth Godin": "https://seths.blog/feed/atom",
+    "Copyblogger": "https://copyblogger.com/feed",
+    "Useinsider": "https://useinsider.com/feed",
+    "Velocity Partners": "velocitypartners.com/feed",
 
-    # High confidence — Substack
-    "Elena Verna": "https://elenaverna.substack.com/feed",           # PLG, monetization, growth loops
-    "Casey Accidental": "https://caseyaccidental.substack.com/feed", # Product-led growth, org design
-    "Rex Woodbury": "https://digitalnative.substack.com/feed",       # Consumer tech, international market trends
-    "Mario Gabriele": "https://thegeneralist.substack.com/feed",     # Company deep-dives, founding/strategy
 
-    # High confidence — WordPress/standard RSS
-    "Andrew Chen": "https://andrewchen.com/feed/",                   # Growth, network effects, a16z vantage
 
-    # Moderate confidence — verify on first run
-    "Kevin Indig": "https://www.kevin-indig.com/feed/",              # SEO-as-growth-channel, compounding acquisition
-    "Dave Gerhardt": "https://davegerhardt.substack.com/feed",       # B2B marketing, brand-led GTM
 }
 
 def hash_url(url: str) -> str:
