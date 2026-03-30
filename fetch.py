@@ -30,9 +30,6 @@ FEEDS = {
     "Copyblogger": "https://copyblogger.com/feed",
     "Useinsider": "https://useinsider.com/feed",
     "Velocity Partners": "velocitypartners.com/feed",
-
-
-
 }
 
 def hash_url(url: str) -> str:
